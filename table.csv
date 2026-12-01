@@ -1,0 +1,1115 @@
+package,rank,item,label
+numpy,32,documentation,documentation
+numpy,32,other,download
+numpy,32,homepage,homepage
+numpy,32,changelog,release notes
+numpy,32,github,source
+numpy,32,issues,tracker
+pandas,32,changelog,changelog
+pandas,32,documentation,documentation
+pandas,32,funding,funding
+pandas,32,homepage,homepage
+pandas,32,issues,issues
+pandas,32,github,source
+pytest,31,changelog,Changelog
+pytest,31,documentation,Contact
+pytest,31,funding,Funding
+pytest,31,homepage,Homepage
+pytest,31,github,Source
+pytest,31,issues,Tracker
+requests,31,documentation,Documentation
+requests,31,github,Source
+ruff,31,changelog,Changelog
+ruff,31,documentation,Documentation
+ruff,31,homepage,Homepage
+ruff,31,github,Repository
+black,30,changelog,Changelog
+black,30,documentation,Documentation
+black,30,issues,Issues
+black,30,github,Repository
+click,30,changelog,Changes
+click,30,other,Chat
+click,30,documentation,Documentation
+click,30,funding,Donate
+click,30,github,Source
+matplotlib,30,issues,Bug Tracker
+matplotlib,30,documentation,Documentation
+matplotlib,30,funding,Donate
+matplotlib,30,other,Download
+matplotlib,30,other,Forum
+matplotlib,30,homepage,Homepage
+matplotlib,30,github,Source Code
+mypy,30,changelog,Changelog
+mypy,30,documentation,Documentation
+mypy,30,homepage,Homepage
+mypy,30,issues,Issues
+mypy,30,github,Repository
+pydantic,30,changelog,Changelog
+pydantic,30,documentation,Documentation
+pydantic,30,funding,Funding
+pydantic,30,homepage,Homepage
+pydantic,30,github,Source
+scipy,30,documentation,documentation
+scipy,30,github,download
+scipy,30,homepage,homepage
+scipy,30,github,source
+scipy,30,issues,tracker
+Django,29,documentation,Documentation
+Django,29,funding,Funding
+Django,29,homepage,Homepage
+Django,29,changelog,Release notes
+Django,29,github,Source
+Django,29,issues,Tracker
+PyYAML,29,issues,Bug Tracker
+PyYAML,29,github,CI
+PyYAML,29,documentation,Documentation
+PyYAML,29,other,Download
+PyYAML,29,homepage,Homepage
+PyYAML,29,other,Mailing lists
+PyYAML,29,github,Source Code
+python-dotenv,29,github,Source
+Flask,28,changelog,Changes
+Flask,28,other,Chat
+Flask,28,documentation,Documentation
+Flask,28,funding,Donate
+Flask,28,github,Source
+Sphinx,28,changelog,Changelog
+Sphinx,28,github,Code
+Sphinx,28,documentation,Documentation
+Sphinx,28,other,Download
+Sphinx,28,homepage,Homepage
+Sphinx,28,issues,Issue tracker
+openai,28,homepage,Homepage
+openai,28,github,Repository
+polars,28,changelog,Changelog
+polars,28,documentation,Documentation
+polars,28,homepage,Homepage
+polars,28,github,Repository
+protobuf,28,homepage,Homepage
+scikit-learn,28,other,download
+scikit-learn,28,homepage,homepage
+scikit-learn,28,changelog,release notes
+scikit-learn,28,github,source
+scikit-learn,28,issues,tracker
+torch,28,documentation,Documentation
+torch,28,other,Forum
+torch,28,homepage,Homepage
+torch,28,issues,Issue Tracker
+torch,28,github,Repository
+tqdm,28,changelog,changelog
+tqdm,28,homepage,homepage
+tqdm,28,github,repository
+tqdm,28,github,wiki
+transformers,28,homepage,Homepage
+urllib3,28,changelog,Changelog
+urllib3,28,github,Code
+urllib3,28,documentation,Documentation
+urllib3,28,issues,Issue tracker
+urllib3,28,documentation,Security policy
+GitPython,27,changelog,Changelog
+GitPython,27,documentation,Documentation
+GitPython,27,github,Source code
+SQLAlchemy,27,changelog,Changelog
+SQLAlchemy,27,github,Discussions
+SQLAlchemy,27,documentation,Documentation
+SQLAlchemy,27,homepage,Homepage
+SQLAlchemy,27,issues,Issue Tracker
+SQLAlchemy,27,github,Source Code
+aiohttp,27,github,CI: GitHub Actions
+aiohttp,27,other,Chat: Matrix
+aiohttp,27,other,Chat: Matrix Space
+aiohttp,27,other,Coverage: codecov
+aiohttp,27,documentation,Docs: Changelog
+aiohttp,27,documentation,Docs: RTD
+aiohttp,27,github,GitHub: issues
+aiohttp,27,github,GitHub: repo
+aiohttp,27,homepage,Homepage
+boto3,27,documentation,Documentation
+boto3,27,homepage,Homepage
+boto3,27,github,Source
+coverage,27,documentation,Documentation
+coverage,27,funding,Funding
+coverage,27,homepage,Homepage
+coverage,27,issues,Issues
+coverage,27,other,Mastodon
+coverage,27,other,Mastodon (nedbat)
+cryptography,27,changelog,changelog
+cryptography,27,documentation,documentation
+cryptography,27,homepage,homepage
+cryptography,27,issues,issues
+cryptography,27,github,source
+datasets,27,github,Download
+datasets,27,homepage,Homepage
+fastapi,27,changelog,Changelog
+fastapi,27,documentation,Documentation
+fastapi,27,homepage,Homepage
+fastapi,27,issues,Issues
+fastapi,27,github,Repository
+flake8,27,homepage,Homepage
+httpx,27,changelog,Changelog
+httpx,27,documentation,Documentation
+httpx,27,homepage,Homepage
+httpx,27,github,Source
+huggingface-hub,27,homepage,Homepage
+hypothesis,27,changelog,changelog
+hypothesis,27,documentation,documentation
+hypothesis,27,homepage,homepage
+hypothesis,27,issues,issues
+hypothesis,27,github,source
+ipython,27,documentation,Documentation
+ipython,27,funding,Funding
+ipython,27,homepage,Homepage
+ipython,27,github,Source
+ipython,27,issues,Tracker
+isort,27,changelog,Changelog
+isort,27,documentation,Documentation
+isort,27,homepage,Homepage
+isort,27,github,Repository
+langchain,27,changelog,Changelog
+langchain,27,documentation,Documentation
+langchain,27,homepage,Homepage
+langchain,27,issues,Issues
+langchain,27,other,Reddit
+langchain,27,github,Repository
+langchain,27,other,Slack
+langchain,27,other,Twitter
+langchain-core,27,changelog,Changelog
+langchain-core,27,documentation,Documentation
+langchain-core,27,homepage,Homepage
+langchain-core,27,issues,Issues
+langchain-core,27,other,Reddit
+langchain-core,27,github,Repository
+langchain-core,27,other,Slack
+langchain-core,27,other,Twitter
+mkdocs-material,27,changelog,Changelog
+mkdocs-material,27,documentation,Documentation
+mkdocs-material,27,issues,Issues
+mkdocs-material,27,other,Maintenance
+mkdocs-material,27,other,Migration
+mkdocs-material,27,github,Source
+networkx,27,issues,Bug Tracker
+networkx,27,documentation,Documentation
+networkx,27,homepage,Homepage
+networkx,27,github,Source Code
+pillow,27,changelog,Changelog
+pillow,27,documentation,Documentation
+pillow,27,funding,Funding
+pillow,27,homepage,Homepage
+pillow,27,other,Mastodon
+pillow,27,changelog,Release notes
+pillow,27,documentation,Security
+pillow,27,github,Source
+plotly,27,changelog,Changelog
+plotly,27,documentation,Documentation
+plotly,27,github,GitHub
+plotly,27,homepage,Homepage
+pre-commit,27,homepage,Homepage
+pyarrow,27,documentation,Documentation
+pyarrow,27,homepage,Homepage
+pyarrow,27,issues,Issues
+pyarrow,27,github,Repository
+pylint,27,issues,Bug Tracker
+pylint,27,other,Discord Server
+pylint,27,documentation,Docs: Contributor Guide
+pylint,27,documentation,Docs: User Guide
+pylint,27,github,Source Code
+pylint,27,changelog,What's New
+pylint,27,homepage,homepage
+pytest-asyncio,27,issues,Bug Tracker
+pytest-asyncio,27,changelog,Changelog
+pytest-asyncio,27,documentation,Documentation
+pytest-asyncio,27,homepage,Homepage
+pytest-asyncio,27,github,Source Code
+pytest-cov,27,changelog,Changelog
+pytest-cov,27,documentation,Documentation
+pytest-cov,27,issues,Issue Tracker
+pytest-cov,27,github,Sources
+redis,27,changelog,Changes
+redis,27,github,Code
+redis,27,documentation,Documentation
+redis,27,homepage,Homepage
+redis,27,issues,Issue tracker
+rich,27,documentation,Documentation
+rich,27,homepage,Homepage
+selenium,27,homepage,Homepage
+sentence-transformers,27,homepage,Homepage
+sentence-transformers,27,github,Repository
+setuptools,27,changelog,Changelog
+setuptools,27,documentation,Documentation
+setuptools,27,github,Source
+spacy,27,homepage,Homepage
+spacy,27,changelog,Release notes
+spacy,27,github,Source
+starlette,27,changelog,Changelog
+starlette,27,documentation,Documentation
+starlette,27,funding,Funding
+starlette,27,homepage,Homepage
+starlette,27,github,Source
+streamlit,27,issues,Bug Tracker
+streamlit,27,other,Community
+streamlit,27,documentation,Documentation
+streamlit,27,homepage,Homepage
+streamlit,27,changelog,Release Notes
+streamlit,27,github,Source Code
+tox,27,changelog,Changelog
+tox,27,documentation,Documentation
+tox,27,homepage,Homepage
+tox,27,github,Source
+tox,27,issues,Tracker
+types-PyYAML,27,changelog,Changes
+types-PyYAML,27,other,Chat
+types-PyYAML,27,github,GitHub
+types-PyYAML,27,homepage,Homepage
+types-PyYAML,27,issues,Issue tracker
+Cython,26,issues,Bug Tracker
+Cython,26,documentation,Documentation
+Cython,26,funding,Donate
+Cython,26,homepage,Homepage
+Cython,26,github,Source Code
+Cython,26,other,User Group
+Jinja2,26,changelog,Changes
+Jinja2,26,other,Chat
+Jinja2,26,documentation,Documentation
+Jinja2,26,funding,Donate
+Jinja2,26,github,Source
+PyJWT,26,homepage,Homepage
+Pygments,26,issues,Bug Tracker
+Pygments,26,changelog,Changelog
+Pygments,26,documentation,Documentation
+Pygments,26,homepage,Homepage
+Pygments,26,github,Source
+Werkzeug,26,changelog,Changes
+Werkzeug,26,other,Chat
+Werkzeug,26,documentation,Documentation
+Werkzeug,26,funding,Donate
+Werkzeug,26,github,Source
+accelerate,26,homepage,Homepage
+anthropic,26,homepage,Homepage
+anthropic,26,github,Repository
+astropy,26,documentation,documentation
+astropy,26,homepage,homepage
+astropy,26,github,repository
+certifi,26,homepage,Homepage
+certifi,26,github,Source
+djangorestframework,26,changelog,Changelog
+djangorestframework,26,funding,Funding
+djangorestframework,26,homepage,Homepage
+djangorestframework,26,github,Source
+docker,26,changelog,Changelog
+docker,26,documentation,Documentation
+docker,26,homepage,Homepage
+docker,26,github,Source
+docker,26,issues,Tracker
+fastmcp,26,documentation,Documentation
+fastmcp,26,homepage,Homepage
+fastmcp,26,github,Repository
+google-auth,26,homepage,Homepage
+grpcio,26,issues,Bug Tracker
+grpcio,26,documentation,Documentation
+grpcio,26,homepage,Homepage
+grpcio,26,github,Source Code
+jax,26,homepage,Homepage
+joblib,26,homepage,Homepage
+joblib,26,github,Source
+jupyterlab,26,changelog,Changelog
+jupyterlab,26,documentation,Documentation
+jupyterlab,26,homepage,Homepage
+jupyterlab,26,issues,Issues
+jupyterlab,26,other,Pypi
+jupyterlab,26,github,Source
+jupyterlab,26,other,Zulip
+langchain-openai,26,changelog,Changelog
+langchain-openai,26,documentation,Documentation
+langchain-openai,26,homepage,Homepage
+langchain-openai,26,issues,Issues
+langchain-openai,26,other,Reddit
+langchain-openai,26,github,Repository
+langchain-openai,26,other,Slack
+langchain-openai,26,other,Twitter
+langgraph,26,changelog,Changelog
+langgraph,26,documentation,Documentation
+langgraph,26,homepage,Homepage
+langgraph,26,other,Reddit
+langgraph,26,other,Slack
+langgraph,26,github,Source
+langgraph,26,other,Twitter
+loguru,26,changelog,Changelog
+loguru,26,documentation,Documentation
+loguru,26,homepage,Homepage
+mcp,26,documentation,Documentation
+mcp,26,homepage,Homepage
+mcp,26,issues,Issues
+mcp,26,github,Repository
+mkdocs,26,documentation,Documentation
+mkdocs,26,changelog,History
+mkdocs,26,issues,Issues
+mkdocs,26,github,Source
+nltk,26,documentation,Documentation
+nltk,26,homepage,Homepage
+nltk,26,issues,Issue Tracker
+nltk,26,github,Source Code
+opencv-python,26,homepage,Homepage
+orjson,26,changelog,changelog
+orjson,26,documentation,documentation
+orjson,26,github,source
+pip,26,changelog,Changelog
+pip,26,documentation,Documentation
+pip,26,homepage,Homepage
+pip,26,github,Source
+playwright,26,changelog,Release notes
+playwright,26,homepage,homepage
+psutil,26,homepage,Homepage
+pypdf,26,issues,Bug Reports
+pypdf,26,changelog,Changelog
+pypdf,26,documentation,Documentation
+pypdf,26,github,Source
+pytz,26,other,Download
+pytz,26,homepage,Homepage
+pytz,26,issues,Issues
+pytz,26,github,Source
+scikit-image,26,documentation,documentation
+scikit-image,26,other,download
+scikit-image,26,homepage,homepage
+scikit-image,26,github,source
+scikit-image,26,issues,tracker
+sphinx-rtd-theme,26,homepage,Homepage
+sphinx-rtd-theme,26,issues,Issue Tracker
+sphinx-rtd-theme,26,github,Source Code
+statsmodels,26,issues,bugtracker
+statsmodels,26,changelog,changelog
+statsmodels,26,documentation,documentation
+statsmodels,26,homepage,homepage
+statsmodels,26,github,repository
+structlog,26,other,Bluesky
+structlog,26,changelog,Changelog
+structlog,26,documentation,Documentation
+structlog,26,funding,Funding
+structlog,26,github,GitHub
+structlog,26,other,Mastodon
+structlog,26,other,Tidelift
+structlog,26,other,Twitter
+sympy,26,homepage,Homepage
+sympy,26,github,Source
+textual,26,issues,Bug Tracker
+textual,26,documentation,Documentation
+textual,26,homepage,Homepage
+textual,26,github,Repository
+tomli,26,changelog,Changelog
+tomli,26,homepage,Homepage
+torchvision,26,homepage,Homepage
+types-requests,26,changelog,Changes
+types-requests,26,other,Chat
+types-requests,26,github,GitHub
+types-requests,26,homepage,Homepage
+types-requests,26,issues,Issue tracker
+watchdog,26,changelog,Changelog
+watchdog,26,documentation,Documentation
+watchdog,26,homepage,Homepage
+watchdog,26,issues,Issues
+watchdog,26,github,Source
+websockets,26,changelog,Changelog
+websockets,26,documentation,Documentation
+websockets,26,funding,Funding
+websockets,26,homepage,Homepage
+websockets,26,issues,Tracker
+xarray,26,documentation,Documentation
+xarray,26,other,SciPy2015-talk
+xarray,26,homepage,homepage
+xarray,26,issues,issue-tracker
+xarray,26,github,source-code
+Faker,25,issues,Bug Tracker
+Faker,25,changelog,Changes
+Faker,25,documentation,Documentation
+Faker,25,homepage,Homepage
+Faker,25,github,Source Code
+Markdown,25,changelog,Changelog
+Markdown,25,documentation,Documentation
+Markdown,25,homepage,Homepage
+Markdown,25,issues,Issue Tracker
+Markdown,25,github,Repository
+MarkupSafe,25,changelog,Changes
+MarkupSafe,25,other,Chat
+MarkupSafe,25,documentation,Documentation
+MarkupSafe,25,funding,Donate
+MarkupSafe,25,github,Source
+Scrapy,25,documentation,Documentation
+Scrapy,25,homepage,Homepage
+Scrapy,25,changelog,Release notes
+Scrapy,25,github,Source
+Scrapy,25,issues,Tracker
+alembic,25,changelog,Changelog
+alembic,25,documentation,Documentation
+alembic,25,homepage,Homepage
+alembic,25,issues,Issue Tracker
+alembic,25,github,Source
+attrs,25,changelog,Changelog
+attrs,25,documentation,Documentation
+attrs,25,funding,Funding
+attrs,25,github,GitHub
+attrs,25,other,Tidelift
+build,25,changelog,changelog
+build,25,homepage,homepage
+build,25,issues,issues
+build,25,github,source
+docling,25,changelog,changelog
+docling,25,homepage,homepage
+docling,25,issues,issues
+docling,25,github,repository
+filelock,25,changelog,Changelog
+filelock,25,documentation,Documentation
+filelock,25,homepage,Homepage
+filelock,25,github,Source
+filelock,25,issues,Tracker
+geopandas,25,homepage,Home
+geopandas,25,github,Repository
+google-api-python-client,25,homepage,Homepage
+google-auth-oauthlib,25,homepage,Homepage
+grpcio-tools,25,issues,Bug Tracker
+grpcio-tools,25,homepage,Homepage
+grpcio-tools,25,github,Source Code
+ipykernel,25,documentation,Documentation
+ipykernel,25,homepage,Homepage
+ipykernel,25,github,Source
+ipykernel,25,issues,Tracker
+jsonschema,25,changelog,Changelog
+jsonschema,25,documentation,Documentation
+jsonschema,25,funding,Funding
+jsonschema,25,homepage,Homepage
+jsonschema,25,issues,Issues
+jsonschema,25,github,Source
+jsonschema,25,other,Tidelift
+keras,25,homepage,Home
+keras,25,github,Repository
+litellm,25,documentation,Documentation
+litellm,25,homepage,Homepage
+litellm,25,github,Repository
+lxml,25,issues,Bug Tracker
+lxml,25,homepage,Homepage
+lxml,25,github,Source
+more-itertools,25,documentation,Documentation
+more-itertools,25,homepage,Homepage
+opentelemetry-api,25,homepage,Homepage
+opentelemetry-api,25,github,Repository
+opentelemetry-sdk,25,homepage,Homepage
+opentelemetry-sdk,25,github,Repository
+packaging,25,documentation,Documentation
+packaging,25,github,Source
+paramiko,25,other,CI
+paramiko,25,changelog,Changelog
+paramiko,25,documentation,Docs
+paramiko,25,issues,Issues
+paramiko,25,github,Source
+platformdirs,25,changelog,Changelog
+platformdirs,25,documentation,Documentation
+platformdirs,25,homepage,Homepage
+platformdirs,25,github,Source
+platformdirs,25,issues,Tracker
+psycopg2-binary,25,changelog,Changes
+psycopg2-binary,25,github,Code
+psycopg2-binary,25,documentation,Documentation
+psycopg2-binary,25,other,Download
+psycopg2-binary,25,homepage,Homepage
+psycopg2-binary,25,issues,Issue Tracker
+pycryptodome,25,changelog,Changelog
+pycryptodome,25,homepage,Homepage
+pycryptodome,25,github,Source
+pydantic-settings,25,changelog,Changelog
+pydantic-settings,25,documentation,Documentation
+pydantic-settings,25,funding,Funding
+pydantic-settings,25,homepage,Homepage
+pydantic-settings,25,github,Source
+pymongo,25,documentation,Documentation
+pymongo,25,homepage,Homepage
+pymongo,25,github,Source
+pymongo,25,issues,Tracker
+pyspark,25,homepage,Homepage
+pytest-mock,25,changelog,Changelog
+pytest-mock,25,documentation,Documentation
+pytest-mock,25,homepage,Homepage
+pytest-mock,25,github,Source
+pytest-mock,25,issues,Tracker
+python-dateutil,25,documentation,Documentation
+python-dateutil,25,homepage,Homepage
+python-dateutil,25,github,Source
+python-multipart,25,changelog,Changelog
+python-multipart,25,documentation,Documentation
+python-multipart,25,homepage,Homepage
+python-multipart,25,github,Source
+shapely,25,documentation,Documentation
+shapely,25,github,Repository
+six,25,homepage,Homepage
+sphinx-autodoc-typehints,25,changelog,Changelog
+sphinx-autodoc-typehints,25,documentation,Documentation
+sphinx-autodoc-typehints,25,homepage,Homepage
+sphinx-autodoc-typehints,25,github,Source
+sphinx-autodoc-typehints,25,issues,Tracker
+tenacity,25,changelog,Changelog
+tenacity,25,documentation,Documentation
+tenacity,25,homepage,Homepage
+tenacity,25,issues,Issues
+tenacity,25,github,Source
+twine,25,documentation,Documentation
+twine,25,homepage,Homepage
+twine,25,other,Packaging tutorial
+twine,25,github,Source
+typer,25,changelog,Changelog
+typer,25,documentation,Documentation
+typer,25,homepage,Homepage
+typer,25,issues,Issues
+typer,25,github,Repository
+typing-extensions,25,issues,Bug Tracker
+typing-extensions,25,changelog,Changes
+typing-extensions,25,documentation,Documentation
+typing-extensions,25,homepage,Home
+typing-extensions,25,github,Q & A
+typing-extensions,25,github,Repository
+ultralytics,25,issues,Bug Reports
+ultralytics,25,changelog,Changelog
+ultralytics,25,documentation,Documentation
+ultralytics,25,homepage,Homepage
+ultralytics,25,github,Source
+uvicorn,25,changelog,Changelog
+uvicorn,25,funding,Funding
+uvicorn,25,homepage,Homepage
+uvicorn,25,github,Source
+websocket-client,25,documentation,Documentation
+websocket-client,25,github,Download
+websocket-client,25,homepage,Homepage
+websocket-client,25,github,Source
+PyGithub,24,documentation,Documentation
+PyGithub,24,github,Source
+PyGithub,24,issues,Tracker
+aiofiles,24,issues,Bug Tracker
+aiofiles,24,changelog,Changelog
+aiofiles,24,github,Repository
+ansible,24,github,Build Data
+ansible,24,documentation,Code of Conduct
+ansible,24,documentation,Documentation
+ansible,24,other,Forum
+ansible,24,homepage,Homepage
+azure-identity,24,github,repository
+azure-storage-blob,24,homepage,Homepage
+bokeh,24,documentation,documentation
+bokeh,24,homepage,homepage
+bokeh,24,github,repository
+cachetools,24,changelog,Changelog
+cachetools,24,documentation,Documentation
+cachetools,24,homepage,Homepage
+cachetools,24,issues,Issues
+cachetools,24,github,Repository
+cachetools,24,github,Source
+ccxt,24,other,Discord
+ccxt,24,documentation,Documentation
+ccxt,24,funding,Funding
+ccxt,24,homepage,Homepage
+ccxt,24,other,Twitter
+celery,24,changelog,Changelog
+celery,24,github,Code
+celery,24,documentation,Documentation
+celery,24,funding,Funding
+celery,24,homepage,Homepage
+celery,24,issues,Tracker
+chardet,24,issues,Bug Tracker
+chardet,24,changelog,Changelog
+chardet,24,documentation,Documentation
+chardet,24,homepage,Homepage
+chardet,24,github,Repository
+charset-normalizer,24,changelog,Changelog
+charset-normalizer,24,github,Code
+charset-normalizer,24,documentation,Documentation
+charset-normalizer,24,issues,Issue tracker
+colorama,24,homepage,Homepage
+dask,24,homepage,Homepage
+discord.py,24,documentation,Documentation
+discord.py,24,issues,Issue tracker
+fsspec,24,changelog,Changelog
+fsspec,24,documentation,Documentation
+fsspec,24,homepage,Homepage
+future,24,homepage,Homepage
+future,24,github,Source
+google-api-core,24,documentation,Documentation
+google-api-core,24,homepage,Homepage
+google-api-core,24,github,Repository
+google-auth-httplib2,24,homepage,Homepage
+google-cloud-pubsub,24,homepage,Homepage
+google-cloud-storage,24,homepage,Homepage
+googleapis-common-protos,24,github,Repository
+gunicorn,24,changelog,Changelog
+gunicorn,24,documentation,Documentation
+gunicorn,24,homepage,Homepage
+gunicorn,24,issues,Issue tracker
+gunicorn,24,github,Source code
+h5py,24,other,Discussion forum
+h5py,24,documentation,Documentation
+h5py,24,homepage,Homepage
+h5py,24,changelog,Release notes
+h5py,24,github,Source
+idna,24,changelog,Changelog
+idna,24,issues,Issue tracker
+idna,24,github,Source
+kafka-python,24,changelog,Changelog
+kafka-python,24,documentation,Documentation
+kafka-python,24,homepage,Homepage
+kafka-python,24,issues,Issues
+kafka-python,24,github,Repository
+langchain-anthropic,24,changelog,Changelog
+langchain-anthropic,24,documentation,Documentation
+langchain-anthropic,24,homepage,Homepage
+langchain-anthropic,24,issues,Issues
+langchain-anthropic,24,other,Reddit
+langchain-anthropic,24,github,Repository
+langchain-anthropic,24,other,Slack
+langchain-anthropic,24,other,Twitter
+langchain-text-splitters,24,changelog,Changelog
+langchain-text-splitters,24,documentation,Documentation
+langchain-text-splitters,24,homepage,Homepage
+langchain-text-splitters,24,issues,Issues
+langchain-text-splitters,24,other,Reddit
+langchain-text-splitters,24,github,Repository
+langchain-text-splitters,24,other,Slack
+langchain-text-splitters,24,other,Twitter
+lightgbm,24,changelog,changelog
+lightgbm,24,documentation,documentation
+lightgbm,24,homepage,homepage
+lightgbm,24,github,repository
+mlflow,24,documentation,documentation
+mlflow,24,homepage,homepage
+mlflow,24,issues,issues
+mlflow,24,github,repository
+moto,24,changelog,Changelog
+moto,24,documentation,Documentation
+moto,24,homepage,Homepage
+moto,24,issues,Issue tracker
+myst-parser,24,documentation,Documentation
+myst-parser,24,homepage,Homepage
+notebook,24,documentation,Documentation
+notebook,24,homepage,Homepage
+notebook,24,github,Source
+notebook,24,issues,Tracker
+onnx,24,homepage,Homepage
+onnx,24,github,Repository
+optuna,24,issues,bugtracker
+optuna,24,documentation,documentation
+optuna,24,homepage,homepage
+optuna,24,github,repository
+peewee,24,changelog,Changelog
+peewee,24,documentation,Documentation
+peewee,24,github,Repository
+pybind11,24,changelog,Changelog
+pybind11,24,other,Chat
+pybind11,24,github,Discussions
+pybind11,24,documentation,Documentation
+pybind11,24,homepage,Homepage
+pybind11,24,issues,Issue Tracker
+pyinstaller,24,documentation,Documentation
+pyinstaller,24,homepage,Homepage
+pyinstaller,24,changelog,Release Notes
+pyinstaller,24,github,Source Code
+pyparsing,24,documentation,Documentation
+pyparsing,24,homepage,Homepage
+pyparsing,24,github,Source
+pytorch-lightning,24,issues,Bug Tracker
+pytorch-lightning,24,documentation,Documentation
+pytorch-lightning,24,github,Download
+pytorch-lightning,24,homepage,Homepage
+pytorch-lightning,24,github,Source Code
+ray,24,homepage,Homepage
+regex,24,homepage,Homepage
+scapy,24,changelog,Changelog
+scapy,24,documentation,Documentation
+scapy,24,github,Download
+scapy,24,homepage,Homepage
+scapy,24,github,Source Code
+seaborn,24,documentation,Docs
+seaborn,24,github,Source
+tiktoken,24,changelog,changelog
+tiktoken,24,homepage,homepage
+tiktoken,24,github,repository
+tornado,24,homepage,Homepage
+tornado,24,github,Source
+types-python-dateutil,24,changelog,Changes
+types-python-dateutil,24,other,Chat
+types-python-dateutil,24,github,GitHub
+types-python-dateutil,24,homepage,Homepage
+types-python-dateutil,24,issues,Issue tracker
+types-setuptools,24,changelog,Changes
+types-setuptools,24,other,Chat
+types-setuptools,24,github,GitHub
+types-setuptools,24,homepage,Homepage
+types-setuptools,24,issues,Issue tracker
+validators,24,changelog,Changelog
+validators,24,documentation,Documentation
+validators,24,homepage,Homepage
+validators,24,github,Repository
+virtualenv,24,changelog,Changelog
+virtualenv,24,documentation,Documentation
+virtualenv,24,funding,Funding
+virtualenv,24,homepage,Homepage
+virtualenv,24,github,Source
+virtualenv,24,other,Tidelift
+virtualenv,24,issues,Tracker
+virtualenv,24,other,thanks.dev
+wheel,24,changelog,Changelog
+wheel,24,documentation,Documentation
+wheel,24,issues,Issue Tracker
+wheel,24,github,Source
+xgboost,24,documentation,documentation
+xgboost,24,github,repository
+yt-dlp,24,documentation,Documentation
+yt-dlp,24,funding,Funding
+yt-dlp,24,github,Repository
+yt-dlp,24,issues,Tracker
+APScheduler,23,changelog,Changelog
+APScheduler,23,documentation,Documentation
+APScheduler,23,issues,Issue tracker
+APScheduler,23,github,Source code
+GDAL,23,changelog,Changelog
+GDAL,23,documentation,Documentation
+GDAL,23,homepage,Homepage
+GDAL,23,issues,Issues
+GDAL,23,github,Repository
+Mako,23,documentation,Documentation
+Mako,23,homepage,Homepage
+Mako,23,issues,Issue Tracker
+PyMySQL,23,changelog,Changelog
+PyMySQL,23,documentation,Documentation
+PyMySQL,23,github,Project
+Twisted,23,changelog,Changelog
+Twisted,23,documentation,Documentation
+Twisted,23,funding,Funding-GitHub
+Twisted,23,funding,Funding-PSF
+Twisted,23,homepage,Homepage
+Twisted,23,issues,Issues
+Twisted,23,github,Source
+altair,23,documentation,Documentation
+altair,23,github,Source
+apache-airflow,23,other,Bluesky
+apache-airflow,23,issues,Bug Tracker
+apache-airflow,23,documentation,Documentation
+apache-airflow,23,other,Downloads
+apache-airflow,23,homepage,Homepage
+apache-airflow,23,other,LinkedIn
+apache-airflow,23,other,Mastodon
+apache-airflow,23,changelog,Release Notes
+apache-airflow,23,other,Slack Chat
+apache-airflow,23,github,Source Code
+apache-airflow,23,other,YouTube
+argcomplete,23,changelog,Change Log
+argcomplete,23,documentation,Documentation
+argcomplete,23,homepage,Homepage
+argcomplete,23,issues,Issue Tracker
+argcomplete,23,github,Source Code
+aws-cdk-lib,23,homepage,Homepage
+aws-cdk-lib,23,github,Source
+awscli,23,changelog,Changelog
+awscli,23,homepage,Homepage
+awscli,23,documentation,Reference
+awscli,23,github,Source
+bandit,23,other,Discord
+bandit,23,documentation,Documentation
+bandit,23,homepage,Homepage
+bandit,23,issues,Issue Tracker
+bandit,23,changelog,Release Notes
+bandit,23,github,Source Code
+bandit,23,funding,Sponsor
+biopython,23,documentation,Documentation
+biopython,23,homepage,Homepage
+biopython,23,github,Source
+biopython,23,issues,Tracker
+boto,23,homepage,Homepage
+botocore,23,homepage,Homepage
+brotli,23,homepage,Homepage
+cffi,23,changelog,Changelog
+cffi,23,other,Contact
+cffi,23,documentation,Documentation
+cffi,23,github,Download
+cffi,23,issues,Issue Tracker
+cffi,23,github,Source Code
+cookiecutter,23,other,Discord
+cookiecutter,23,documentation,Documentation
+cookiecutter,23,homepage,Homepage
+cookiecutter,23,issues,Issues
+crewai,23,documentation,Documentation
+crewai,23,homepage,Homepage
+crewai,23,github,Repository
+dateparser,23,changelog,History
+dateparser,23,github,Source
+decorator,23,homepage,Homepage
+decorator,23,github,Repository
+deepspeed,23,documentation,Documentation
+deepspeed,23,homepage,Homepage
+deepspeed,23,github,Source
+diffusers,23,homepage,Homepage
+django-filter,23,issues,Bug Tracker
+django-filter,23,changelog,Changelog
+django-filter,23,documentation,Documentation
+django-filter,23,homepage,Homepage
+django-filter,23,github,Source Code
+dspy,23,homepage,homepage
+elasticsearch,23,documentation,Documentation
+elasticsearch,23,homepage,Homepage
+elasticsearch,23,issues,Issue Tracker
+elasticsearch,23,github,Source Code
+factory-boy,23,homepage,Homepage
+faiss-cpu,23,documentation,Documentation
+faiss-cpu,23,homepage,Homepage
+faiss-cpu,23,issues,Issues
+faiss-cpu,23,github,Repository
+fake-useragent,23,homepage,Homepage
+fonttools,23,homepage,Homepage
+furo,23,github,GitHub
+gensim,23,other,Download
+gensim,23,homepage,Homepage
+gensim,23,github,Source
+geopy,23,github,Discussions
+geopy,23,documentation,Documentation
+geopy,23,homepage,Homepage
+geopy,23,issues,Issue Tracker
+geopy,23,github,Source Code
+gevent,23,issues,Bug Tracker
+gevent,23,changelog,Changes
+gevent,23,documentation,Documentation
+gevent,23,homepage,Homepage
+gevent,23,github,Source Code
+google-cloud-bigquery,23,github,Repository
+google-cloud-core,23,homepage,Homepage
+google-cloud-firestore,23,homepage,Homepage
+google-cloud-logging,23,homepage,Homepage
+google-cloud-secret-manager,23,homepage,Homepage
+google-genai,23,homepage,Homepage
+gradio,23,homepage,Homepage
+gym,23,homepage,Homepage
+gymnasium,23,issues,Bug Report
+gymnasium,23,documentation,Documentation
+gymnasium,23,homepage,Homepage
+gymnasium,23,github,Repository
+importlib-metadata,23,github,Source
+jaxlib,23,homepage,Homepage
+jupytext,23,documentation,Documentation
+jupytext,23,homepage,Homepage
+jupytext,23,github,Source Code
+kubernetes,23,homepage,Homepage
+langchain-ollama,23,changelog,Changelog
+langchain-ollama,23,documentation,Documentation
+langchain-ollama,23,homepage,Homepage
+langchain-ollama,23,issues,Issues
+langchain-ollama,23,other,Reddit
+langchain-ollama,23,github,Repository
+langchain-ollama,23,other,Slack
+langchain-ollama,23,other,Twitter
+langgraph-checkpoint-sqlite,23,other,Reddit
+langgraph-checkpoint-sqlite,23,other,Slack
+langgraph-checkpoint-sqlite,23,github,Source
+langgraph-checkpoint-sqlite,23,other,Twitter
+librosa,23,other,Discussion forum
+librosa,23,documentation,Documentation
+librosa,23,github,Download
+librosa,23,homepage,Homepage
+librosa,23,github,Source
+librosa,23,issues,Tracker
+lightning,23,issues,Bug Tracker
+lightning,23,documentation,Documentation
+lightning,23,github,Download
+lightning,23,homepage,Homepage
+lightning,23,github,Source Code
+llama-index,23,documentation,Documentation
+llama-index,23,homepage,Homepage
+llama-index,23,github,Repository
+marshmallow,23,changelog,Changelog
+marshmallow,23,funding,Funding
+marshmallow,23,issues,Issues
+marshmallow,23,github,Source
+marshmallow,23,other,Tidelift
+nonebot2,23,issues,Bug Tracker
+nonebot2,23,changelog,Changelog
+nonebot2,23,documentation,Documentation
+nonebot2,23,funding,Funding
+nonebot2,23,homepage,Homepage
+nonebot2,23,github,Repository
+nox,23,issues,bug-tracker
+nox,23,documentation,documentation
+nox,23,homepage,homepage
+nox,23,github,repository
+oauthlib,23,changelog,Changelog
+oauthlib,23,documentation,Documentation
+oauthlib,23,other,Gitter
+oauthlib,23,homepage,Homepage
+oauthlib,23,issues,Issues
+oauthlib,23,github,Source
+oauthlib,23,funding,Sponsor
+openai-agents,23,homepage,Homepage
+openai-agents,23,github,Repository
+pendulum,23,documentation,Documentation
+pendulum,23,homepage,Homepage
+pendulum,23,github,Repository
+phonenumbers,23,homepage,homepage
+pika,23,documentation,Documentation
+pika,23,homepage,Homepage
+pika,23,github,Source
+poetry,23,changelog,Changelog
+poetry,23,documentation,Documentation
+poetry,23,homepage,Homepage
+poetry,23,github,Repository
+prometheus-client,23,documentation,Documentation
+prometheus-client,23,homepage,Homepage
+prompt-toolkit,23,documentation,Documentation
+prompt-toolkit,23,homepage,Homepage
+psycopg2,23,changelog,Changes
+psycopg2,23,github,Code
+psycopg2,23,documentation,Documentation
+psycopg2,23,other,Download
+psycopg2,23,homepage,Homepage
+psycopg2,23,issues,Issue Tracker
+pycodestyle,23,changelog,Changes
+pycodestyle,23,homepage,Homepage
+pycryptodomex,23,changelog,Changelog
+pycryptodomex,23,homepage,Homepage
+pycryptodomex,23,github,Source
+pydantic-ai,23,changelog,Changelog
+pydantic-ai,23,documentation,Documentation
+pydantic-ai,23,homepage,Homepage
+pydantic-ai,23,github,Source
+pygame,23,issues,Bug Tracker
+pygame,23,documentation,Documentation
+pygame,23,homepage,Homepage
+pygame,23,github,Source
+pygame,23,other,Twitter
+pytest-randomly,23,changelog,Changelog
+pytest-randomly,23,funding,Funding
+pytest-randomly,23,github,Repository
+pytest-xdist,23,changelog,Changelog
+pytest-xdist,23,documentation,Documentation
+pytest-xdist,23,homepage,Homepage
+pytest-xdist,23,github,Source
+pytest-xdist,23,issues,Tracker
+python-slugify,23,changelog,Changelog
+python-slugify,23,homepage,Homepage
+python-slugify,23,issues,Issues
+python-socketio,23,changelog,Changelog
+python-socketio,23,documentation,Documentation
+python-socketio,23,funding,Funding
+python-socketio,23,homepage,Homepage
+python-socketio,23,issues,Issue Tracker
+python-socketio,23,other,Source Code
+python-telegram-bot,23,issues,Bug Tracker
+python-telegram-bot,23,changelog,Changelog
+python-telegram-bot,23,documentation,Documentation
+python-telegram-bot,23,homepage,Homepage
+python-telegram-bot,23,changelog,News
+python-telegram-bot,23,github,Source Code
+python-telegram-bot,23,other,Support
+pyzmq,23,documentation,Documentation
+pyzmq,23,homepage,Homepage
+pyzmq,23,github,Source
+pyzmq,23,issues,Tracker
+qiskit,23,other,API Reference
+qiskit,23,changelog,Changelog
+qiskit,23,documentation,Documentation
+qiskit,23,homepage,Homepage
+qiskit,23,issues,Issues
+qiskit,23,github,Repository
+responses,23,issues,Bug Tracker
+responses,23,changelog,Changes
+responses,23,documentation,Documentation
+responses,23,homepage,Homepage
+responses,23,github,Source Code
+sanic,23,homepage,Homepage
+sh,23,documentation,Documentation
+sh,23,homepage,Homepage
+sh,23,github,Repository
+sqlparse,23,documentation,Documentation
+sqlparse,23,homepage,Home
+sqlparse,23,changelog,Release Notes
+sqlparse,23,github,Source
+sqlparse,23,issues,Tracker
+termcolor,23,changelog,Changelog
+termcolor,23,homepage,Homepage
+termcolor,23,github,Source
+threadpoolctl,23,homepage,homepage
+timm,23,documentation,documentation
+timm,23,homepage,homepage
+timm,23,github,repository
+toml,23,homepage,Homepage
+torch-geometric,23,changelog,changelog
+torch-geometric,23,documentation,documentation
+torch-geometric,23,homepage,homepage
+torch-geometric,23,github,repository
+types-psutil,23,changelog,Changes
+types-psutil,23,other,Chat
+types-psutil,23,github,GitHub
+types-psutil,23,homepage,Homepage
+types-psutil,23,issues,Issue tracker
+types-pytz,23,changelog,Changes
+types-pytz,23,other,Chat
+types-pytz,23,github,GitHub
+types-pytz,23,homepage,Homepage
+types-pytz,23,issues,Issue tracker
+types-tqdm,23,changelog,Changes
+types-tqdm,23,other,Chat
+types-tqdm,23,github,GitHub
+types-tqdm,23,homepage,Homepage
+types-tqdm,23,issues,Issue tracker
+ujson,23,github,Download
+ujson,23,homepage,Homepage
+ujson,23,github,Source
+uv,23,changelog,Changelog
+uv,23,other,Discord
+uv,23,documentation,Documentation
+uv,23,homepage,Homepage
+uv,23,github,Releases
+uv,23,github,Repository
+wagtail,23,changelog,Changelog
+wagtail,23,documentation,Documentation
+wagtail,23,funding,Funding
+wagtail,23,homepage,Homepage
+wagtail,23,issues,Issue Tracker
+wagtail,23,github,Repository
+web3,23,documentation,Documentation
+web3,23,funding,Funding
+web3,23,homepage,Homepage
+web3,23,issues,Issues
+web3,23,github,Repository
+youtube_dl,23,homepage,Homepage
+arrow,22,documentation,Documentation
+arrow,22,issues,Issues
+arrow,22,github,Source
+autopep8,22,github,Repository
+django-extensions,22,changelog,Changelog
+django-extensions,22,documentation,Documentation
+django-extensions,22,homepage,Homepage
+django-extensions,22,github,Source
+django-extensions,22,issues,Tracker
+fire,22,homepage,Homepage
+fire,22,github,Repository
+flatbuffers,22,documentation,Documentation
+flatbuffers,22,homepage,Homepage
+flatbuffers,22,github,Source
+freezegun,22,issues,Bug Tracker
+freezegun,22,changelog,Changes
+freezegun,22,documentation,Documentation
+freezegun,22,homepage,Homepage
+freezegun,22,github,Source Code
+invoke,22,other,CI
+invoke,22,changelog,Changelog
+invoke,22,documentation,Docs
+invoke,22,issues,Issues
+invoke,22,github,Source
+lark,22,github,Download
+lark,22,homepage,Homepage
+python-docx,22,changelog,Changelog
+python-docx,22,documentation,Documentation
+python-docx,22,homepage,Homepage
+python-docx,22,github,Repository
+qrcode,22,homepage,Homepage
+schedule,22,changelog,Changelog
+schedule,22,documentation,Documentation
+schedule,22,github,Download
+schedule,22,homepage,Homepage
+schedule,22,issues,Issues
+schedule,22,github,Repository
+sphinx-autobuild,22,changelog,Changelog
+sphinx-autobuild,22,documentation,Documentation
+sphinx-autobuild,22,other,Download
+sphinx-autobuild,22,issues,Issue tracker
+sphinx-autobuild,22,github,Source
+xmltodict,22,homepage,Homepage

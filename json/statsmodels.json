@@ -1,0 +1,7 @@
+{
+  "bugtracker": "https://github.com/statsmodels/statsmodels/issues",
+  "changelog": "https://bashtage.github.io/arch/changes.html",
+  "documentation": "https://www.statsmodels.org/stable/index.html",
+  "homepage": "https://www.statsmodels.org",
+  "repository": "https://github.com/statsmodels/statsmodels"
+}
